@@ -1,0 +1,21 @@
+{
+  "name": "image-viewer-bff",
+  "version": "1.0.0",
+  "description": "Cliente de imágenes con BFF para orquestación de datos",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:client\" \"npm run dev:bff\"",
+    "dev:client": "cd client && npm run dev",
+    "dev:bff": "cd bff && npm run dev",
+    "build": "npm run build:client && npm run build:bff",
+    "build:client": "cd client && npm run build",
+    "build:bff": "cd bff && npm run build",
+    "install:all": "npm install && cd client && npm install && cd ../bff && npm install"
+  },
+  "keywords": ["typescript", "react", "bff", "api"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
